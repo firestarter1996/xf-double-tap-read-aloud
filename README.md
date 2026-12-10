@@ -2,6 +2,10 @@
 
 A plugin for Nagram XF. Double tap a bot message that has a Read Aloud button and it starts reading. Double tap it again to pause, and again to resume.
 
+## Now part of Offline Read
+
+Since 12-10-2026 this plugin lives inside the **Offline Read** plugin in Nagram XF, with its own on and off switch in that plugin's settings. Every setting carried over.
+
 ## Why I made it
 
 My bridge bot puts a Read Aloud button under every message it posts, and the button turns into a little player while the message is read. Hitting a button while walking is fiddly. A double tap anywhere on the message is easier.
